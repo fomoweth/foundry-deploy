@@ -1,0 +1,22 @@
+{
+	"name": "foundry-deploy",
+	"version": "0.1.0",
+	"description": "A unified deployment toolkit for Foundry projects that generates Solidity deployer libraries and tracks deployment history",
+	"keywords": [
+		"foundry",
+		"solidity",
+		"smart-contract",
+		"deployment"
+	],
+	"author": "fomoweth",
+	"license": "MIT",
+	"main": "index.js",
+	"type": "module",
+	"engines": {
+		"node": ">=18"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/fomoweth/foundry-deploy.git"
+	}
+}
