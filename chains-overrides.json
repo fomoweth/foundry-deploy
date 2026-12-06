@@ -1,0 +1,31 @@
+{
+	"25": {
+		"chainId": 25,
+		"name": "Cronos Mainnet",
+		"slug": "cronos",
+		"shortName": "cro",
+		"isTestnet": false,
+		"nativeCurrency": {
+			"name": "Cronos",
+			"symbol": "CRO",
+			"decimals": 18
+		},
+		"rpc": [
+			"https://cronos.drpc.org",
+			"https://evm.cronos.org",
+			"https://cronos-evm-rpc.publicnode.com",
+			"https://public.1rpc.io/cro",
+			"https://rpc.vvs.finance",
+			"https://rpc.nebkas.ro",
+			"https://evm.cronos.com",
+			"https://cronos-rpc.blockreq.com/v1/rpc/public"
+		],
+		"explorers": [
+			{
+				"platform": "custom",
+				"url": "https://explorer.cronos.com",
+				"apiUrl": "https://explorer-api.cronos.org/mainnet/api/v2"
+			}
+		]
+	}
+}
